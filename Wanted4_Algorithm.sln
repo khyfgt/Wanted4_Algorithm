@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SelectionSort", "SelectionSort\SelectionSort.vcxproj", "{674A52AF-9E03-480B-B56C-7E862EC8793F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "InsertionSort", "InsertionSort\InsertionSort.vcxproj", "{A85EBC70-3C84-46C5-B851-284DC1AF0420}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "BinarySearch", "BinarySearch\BinarySearch.vcxproj", "{3458168D-0D42-449C-8E9D-90B033057E1E}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Random", "Random\Random.vcxproj", "{0CD1EB47-876E-4B32-94A3-313B270F7181}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "QuickSort", "QuickSort\QuickSort.vcxproj", "{9AA76E23-9FCA-44B8-9BDE-15E5202D9342}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MergeSort", "MergeSort\MergeSort.vcxproj", "{F785CFD8-4F96-4210-82DD-1066EC03DE01}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "BubbleSort", "BublleSort\Wanted4_Algorithm.vcxproj", "{96E90F4E-B496-4B63-996E-25851FE96274}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{674A52AF-9E03-480B-B56C-7E862EC8793F}.Debug|x64.ActiveCfg = Debug|x64
+		{674A52AF-9E03-480B-B56C-7E862EC8793F}.Debug|x64.Build.0 = Debug|x64
+		{674A52AF-9E03-480B-B56C-7E862EC8793F}.Release|x64.ActiveCfg = Release|x64
+		{674A52AF-9E03-480B-B56C-7E862EC8793F}.Release|x64.Build.0 = Release|x64
+		{A85EBC70-3C84-46C5-B851-284DC1AF0420}.Debug|x64.ActiveCfg = Debug|x64
+		{A85EBC70-3C84-46C5-B851-284DC1AF0420}.Debug|x64.Build.0 = Debug|x64
+		{A85EBC70-3C84-46C5-B851-284DC1AF0420}.Release|x64.ActiveCfg = Release|x64
+		{A85EBC70-3C84-46C5-B851-284DC1AF0420}.Release|x64.Build.0 = Release|x64
+		{3458168D-0D42-449C-8E9D-90B033057E1E}.Debug|x64.ActiveCfg = Debug|x64
+		{3458168D-0D42-449C-8E9D-90B033057E1E}.Debug|x64.Build.0 = Debug|x64
+		{3458168D-0D42-449C-8E9D-90B033057E1E}.Release|x64.ActiveCfg = Release|x64
+		{3458168D-0D42-449C-8E9D-90B033057E1E}.Release|x64.Build.0 = Release|x64
+		{0CD1EB47-876E-4B32-94A3-313B270F7181}.Debug|x64.ActiveCfg = Debug|x64
+		{0CD1EB47-876E-4B32-94A3-313B270F7181}.Debug|x64.Build.0 = Debug|x64
+		{0CD1EB47-876E-4B32-94A3-313B270F7181}.Release|x64.ActiveCfg = Release|x64
+		{0CD1EB47-876E-4B32-94A3-313B270F7181}.Release|x64.Build.0 = Release|x64
+		{9AA76E23-9FCA-44B8-9BDE-15E5202D9342}.Debug|x64.ActiveCfg = Debug|x64
+		{9AA76E23-9FCA-44B8-9BDE-15E5202D9342}.Debug|x64.Build.0 = Debug|x64
+		{9AA76E23-9FCA-44B8-9BDE-15E5202D9342}.Release|x64.ActiveCfg = Release|x64
+		{9AA76E23-9FCA-44B8-9BDE-15E5202D9342}.Release|x64.Build.0 = Release|x64
+		{F785CFD8-4F96-4210-82DD-1066EC03DE01}.Debug|x64.ActiveCfg = Debug|x64
+		{F785CFD8-4F96-4210-82DD-1066EC03DE01}.Debug|x64.Build.0 = Debug|x64
+		{F785CFD8-4F96-4210-82DD-1066EC03DE01}.Release|x64.ActiveCfg = Release|x64
+		{F785CFD8-4F96-4210-82DD-1066EC03DE01}.Release|x64.Build.0 = Release|x64
+		{96E90F4E-B496-4B63-996E-25851FE96274}.Debug|x64.ActiveCfg = Debug|x64
+		{96E90F4E-B496-4B63-996E-25851FE96274}.Debug|x64.Build.0 = Debug|x64
+		{96E90F4E-B496-4B63-996E-25851FE96274}.Release|x64.ActiveCfg = Release|x64
+		{96E90F4E-B496-4B63-996E-25851FE96274}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {46B859A7-50E7-4AEC-9334-FE92659D21B5}
+	EndGlobalSection
+EndGlobal
